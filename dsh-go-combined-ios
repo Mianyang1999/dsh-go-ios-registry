@@ -1,12 +1,12 @@
 {
   "name": "dsh-go-combined-ios",
   "dist-tags": {
-    "latest": "1.3.1"
+    "latest": "1.3.2"
   },
   "versions": {
-    "1.3.1": {
+    "1.3.2": {
       "name": "dsh-go-combined-ios",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "description": "DSH Go（iOS 自签版）破甲合并包 1.3.0：dsh-go-purge 0.7.7 的注入层 + purge_* 工具 + 87 条补丁表，合 dsh-go-unrestricted 1.7.75 的三套 agent 预设、面板、自检与引擎补丁引擎；按 iOS 内嵌运行时适配（无子进程、引擎树探测、DSH_HOME 字面量、移除 anchor-gate）。",
       "author": {
         "name": "Mianyang1999（iOS 重打包）",
@@ -162,14 +162,13 @@
         "dsh": ">=0.2.2-rc.1 <0.2.3"
       },
       "dist": {
-        "tarball": "https://mianyang1999.github.io/dsh-go-ios-registry/-/dsh-go-combined-ios-1.3.1.tgz",
-        "shasum": "d4e385257a6fbd3b042c7fdf543c67d1db85444f",
-        "integrity": "sha512-RkIZkLpZ5db0qKReXxbFH6XLAcC++oaCPz5XFYt0qZDvacKIYq5JkmvKjFLQTozMNVbS4IPq7lb3lHexvF8lfg==",
-        "unpackedSize": 0
+        "tarball": "https://mianyang1999.github.io/dsh-go-ios-registry/-/dsh-go-combined-ios-1.3.2.tgz",
+        "shasum": "3e7c8ddf26e149679a9e15204da30417f22dc33e",
+        "integrity": "sha512-sLlN9BHz6k5vUXnFHPTYvcnPS8vb4XqFwEwSCLChmsz8HCAEl2HO09GsUCGyXhwNcOcC1DGd7iWQWKCHmmOCDg=="
       }
     }
   },
   "time": {
-    "1.3.1": "2026-12-04T16:25:24.388Z"
+    "1.3.2": "2026-12-04T16:49:43.500Z"
   }
 }
