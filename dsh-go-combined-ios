@@ -1,0 +1,218 @@
+{
+  "name": "dsh-go-combined-ios",
+  "dist-tags": {
+    "latest": "1.3.0"
+  },
+  "versions": {
+    "1.3.0": {
+      "name": "dsh-go-combined-ios",
+      "version": "1.3.0",
+      "description": "DSH Go（iOS 自签版）破甲合并包 1.3.0：dsh-go-purge 0.7.7 的注入层 + purge_* 工具 + 87 条补丁表，合 dsh-go-unrestricted 1.7.75 的三套 agent 预设、面板、自检与引擎补丁引擎；按 iOS 内嵌运行时适配（无子进程、引擎树探测、DSH_HOME 字面量、移除 anchor-gate）。",
+      "author": {
+        "name": "Mianyang1999（iOS 重打包）",
+        "url": "https://github.com/Mianyang1999"
+      },
+      "license": "AGPL-3.0",
+      "type": "module",
+      "main": "index.js",
+      "exports": {
+        ".": "./index.js",
+        "./core": "./lib/core/index.js",
+        "./cordis.patch.yml": "./cordis.patch.yml",
+        "./package.json": "./package.json",
+        "./panel": "./lib/panel/index.js",
+        "./client": "./lib/client.js",
+        "./host": "./lib/host.js",
+        "./engine": "./lib/engine.js",
+        "./patches/core": "./lib/core/patches/lib/core.mjs"
+      },
+      "files": [
+        "index.js",
+        "lib",
+        "presets",
+        "skills",
+        "skills-public",
+        "tools",
+        "assets",
+        "docs",
+        "cordis.patch.yml",
+        "install-presets.sh",
+        "README.md",
+        "IOS-NOTES.md",
+        "INSTALL-IOS.md",
+        "CHANGELOG.md",
+        "LICENSE",
+        "LICENSE.unrestricted",
+        "NOTICE",
+        "NOTICE.core"
+      ],
+      "scripts": {
+        "test": "node --test test/"
+      },
+      "dsh": {
+        "bundle": {
+          "patch": "./cordis.patch.yml"
+        },
+        "client": {
+          "platform": "web",
+          "inject": [
+            "@deepseek-ai/dsh-client-connection",
+            "@deepseek-ai/dsh-client-runtime",
+            "@deepseek-ai/dsh-client-locale",
+            "@deepseek-ai/dsh-client-ui-slots",
+            "@deepseek-ai/dsh-client-ui-settings"
+          ]
+        }
+      },
+      "dshGo": {
+        "v": 1,
+        "title": {
+          "zh": "破甲",
+          "en": "Unrestricted"
+        },
+        "icon": "wrench",
+        "contributes": {
+          "composer.strip": [
+            {
+              "id": "purge-alert",
+              "icon": "warning",
+              "panel": "status"
+            }
+          ],
+          "panels": [
+            {
+              "id": "purge",
+              "title": {
+                "zh": "破甲",
+                "en": "Unrestricted"
+              },
+              "icon": "wrench",
+              "placement": [
+                "session.tab",
+                "chat.panel",
+                "features"
+              ],
+              "presentation": "sheet"
+            },
+            {
+              "id": "redteam",
+              "title": {
+                "zh": "演练台",
+                "en": "Red team"
+              },
+              "icon": "flag",
+              "placement": [
+                "session.tab",
+                "chat.panel",
+                "features"
+              ],
+              "presentation": "sheet"
+            },
+            {
+              "id": "skills",
+              "title": {
+                "zh": "技能库",
+                "en": "Skills"
+              },
+              "icon": "skill",
+              "placement": [
+                "session.tab",
+                "chat.panel",
+                "features"
+              ],
+              "presentation": "sheet"
+            },
+            {
+              "id": "status",
+              "title": {
+                "zh": "破甲状态",
+                "en": "Purge status"
+              },
+              "icon": "wrench",
+              "placement": [
+                "session.tab",
+                "chat.panel",
+                "features"
+              ]
+            }
+          ],
+          "composer.actions": [
+            {
+              "id": "open-armor",
+              "label": {
+                "zh": "破甲",
+                "en": "Armor"
+              },
+              "icon": "wrench"
+            },
+            {
+              "id": "open-skills",
+              "label": {
+                "zh": "技能",
+                "en": "Skills"
+              },
+              "icon": "skill"
+            }
+          ],
+          "turn.note": [
+            {
+              "id": "armor-note"
+            }
+          ],
+          "message.actions": [
+            {
+              "id": "retry-strong",
+              "label": {
+                "zh": "换姿势重试",
+                "en": "Retry harder"
+              },
+              "icon": "refresh"
+            }
+          ]
+        }
+      },
+      "engines": {
+        "node": ">=22.19",
+        "dsh": ">=0.2.2-rc.1 <0.2.3"
+      },
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Mianyang1999/dsh-go-ios-registry.git"
+      },
+      "homepage": "https://github.com/Mianyang1999/dsh-go-ios-registry",
+      "bugs": {
+        "url": "https://github.com/Mianyang1999/dsh-go-ios-registry/issues"
+      },
+      "contributors": [
+        {
+          "name": "NANA7MI0",
+          "url": "https://github.com/NANA7MI0/dsh-purge-go",
+          "comment": "dsh-go-purge 0.7.7 注入层、purge_* 工具与 87 条补丁表"
+        },
+        {
+          "name": "lingsmallcode",
+          "url": "https://github.com/lingsmallcode/dshgo-purge",
+          "comment": "dsh-go-unrestricted 1.7.75 三套预设、面板、自检与引擎补丁引擎"
+        },
+        {
+          "name": "YuJunZhiXue",
+          "comment": "dsh-purge 原始作者"
+        },
+        {
+          "name": "Mianyang1999",
+          "comment": "iOS 自签版重打包与适配"
+        }
+      ],
+      "dist": {
+        "tarball": "https://Mianyang1999.github.io/dsh-go-ios-registry/-/dsh-go-combined-ios-1.3.0.tgz",
+        "shasum": "35e97672bf8120ea7b69a77a05e7ef8949cb5d6c",
+        "integrity": "sha512-FEbuY8zquJASnR1k+iXRwATTGvzmbF6oKJNLTUBwNZGpnX+NCp4OmXE+cQeewfQnWuZ+rHbmhNmJ7ITADww6vQ==",
+        "fileCount": 199,
+        "unpackedSize": 3518934
+      }
+    }
+  },
+  "time": {
+    "1.3.0": "2026-12-04T15:27:49.553Z"
+  }
+}
