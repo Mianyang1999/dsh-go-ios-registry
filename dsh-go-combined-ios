@@ -1,12 +1,12 @@
 {
   "name": "dsh-go-combined-ios",
   "dist-tags": {
-    "latest": "1.3.0"
+    "latest": "1.3.1"
   },
   "versions": {
-    "1.3.0": {
+    "1.3.1": {
       "name": "dsh-go-combined-ios",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "description": "DSH Go（iOS 自签版）破甲合并包 1.3.0：dsh-go-purge 0.7.7 的注入层 + purge_* 工具 + 87 条补丁表，合 dsh-go-unrestricted 1.7.75 的三套 agent 预设、面板、自检与引擎补丁引擎；按 iOS 内嵌运行时适配（无子进程、引擎树探测、DSH_HOME 字面量、移除 anchor-gate）。",
       "author": {
         "name": "Mianyang1999（iOS 重打包）",
@@ -21,7 +21,6 @@
         "./cordis.patch.yml": "./cordis.patch.yml",
         "./package.json": "./package.json",
         "./panel": "./lib/panel/index.js",
-        "./client": "./lib/client.js",
         "./host": "./lib/host.js",
         "./engine": "./lib/engine.js",
         "./patches/core": "./lib/core/patches/lib/core.mjs"
@@ -30,11 +29,8 @@
         "index.js",
         "lib",
         "presets",
-        "skills",
-        "skills-public",
         "tools",
         "assets",
-        "docs",
         "cordis.patch.yml",
         "install-presets.sh",
         "README.md",
@@ -52,16 +48,6 @@
       "dsh": {
         "bundle": {
           "patch": "./cordis.patch.yml"
-        },
-        "client": {
-          "platform": "web",
-          "inject": [
-            "@deepseek-ai/dsh-client-connection",
-            "@deepseek-ai/dsh-client-runtime",
-            "@deepseek-ai/dsh-client-locale",
-            "@deepseek-ai/dsh-client-ui-slots",
-            "@deepseek-ai/dsh-client-ui-settings"
-          ]
         }
       },
       "dshGo": {
@@ -175,44 +161,15 @@
         "node": ">=22.19",
         "dsh": ">=0.2.2-rc.1 <0.2.3"
       },
-      "repository": {
-        "type": "git",
-        "url": "git+https://github.com/Mianyang1999/dsh-go-ios-registry.git"
-      },
-      "homepage": "https://github.com/Mianyang1999/dsh-go-ios-registry",
-      "bugs": {
-        "url": "https://github.com/Mianyang1999/dsh-go-ios-registry/issues"
-      },
-      "contributors": [
-        {
-          "name": "NANA7MI0",
-          "url": "https://github.com/NANA7MI0/dsh-purge-go",
-          "comment": "dsh-go-purge 0.7.7 注入层、purge_* 工具与 87 条补丁表"
-        },
-        {
-          "name": "lingsmallcode",
-          "url": "https://github.com/lingsmallcode/dshgo-purge",
-          "comment": "dsh-go-unrestricted 1.7.75 三套预设、面板、自检与引擎补丁引擎"
-        },
-        {
-          "name": "YuJunZhiXue",
-          "comment": "dsh-purge 原始作者"
-        },
-        {
-          "name": "Mianyang1999",
-          "comment": "iOS 自签版重打包与适配"
-        }
-      ],
       "dist": {
-        "tarball": "https://Mianyang1999.github.io/dsh-go-ios-registry/-/dsh-go-combined-ios-1.3.0.tgz",
-        "shasum": "35e97672bf8120ea7b69a77a05e7ef8949cb5d6c",
-        "integrity": "sha512-FEbuY8zquJASnR1k+iXRwATTGvzmbF6oKJNLTUBwNZGpnX+NCp4OmXE+cQeewfQnWuZ+rHbmhNmJ7ITADww6vQ==",
-        "fileCount": 199,
-        "unpackedSize": 3518934
+        "tarball": "https://mianyang1999.github.io/dsh-go-ios-registry/-/dsh-go-combined-ios-1.3.1.tgz",
+        "shasum": "ab6a36946a9150f5158fb7675800a76511ea6615",
+        "integrity": "sha512-dhtkcRVEv8dSiZAUpzWoL82YfzZPlrO4WAZ5SCE6g1C7E8qffNs7m0jSLtO7Vb26xpEDFkULJRFiJFIbTMScwg==",
+        "unpackedSize": 0
       }
     }
   },
   "time": {
-    "1.3.0": "2026-12-04T15:27:49.553Z"
+    "1.3.1": "2026-12-04T16:24:10.979Z"
   }
 }
