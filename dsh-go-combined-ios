@@ -1,7 +1,7 @@
 {
   "name": "dsh-go-combined-ios",
   "dist-tags": {
-    "latest": "1.3.5"
+    "latest": "1.3.6"
   },
   "versions": {
     "1.3.3": {
@@ -550,11 +550,209 @@
         "integrity": "sha512-+JTYBAMpl4sr9RYtNrer2fUDDPKlWZwIC+HG/gHsjIZtQbEq1eD6Lv8OVOXDBLWu5NPwujpqaRA6ZJvZpZwT8g=="
       },
       "dshIosFix": "iOS 修复版：修引擎启动卡死、权限预设报错、面板破甲异常误报、opt-in 补丁状态与实际不一致"
+    },
+    "1.3.6": {
+      "name": "dsh-go-combined-ios",
+      "description": "DSH Go（iOS 自签版）破甲合并包 1.3.6：dsh-go-purge 0.7.7 的注入层 + purge_* 工具 + 87 条补丁表，合 dsh-go-unrestricted 1.7.75 的三套 agent 预设、面板、自检与引擎补丁引擎；按 iOS 内嵌运行时适配（无子进程、引擎树探测、DSH_HOME 运行时求值、移除 anchor-gate、移除会卡住引擎启动的 MCP server row、opt-in 补丁清单走 DSH_GO_OPT_IN；移植社区线 v1.7.26 的 continue-retry：仅思考响应不算回答完成、请求级错误自动重试）。",
+      "author": {
+        "name": "Mianyang1999（iOS 重打包）",
+        "url": "https://github.com/Mianyang1999"
+      },
+      "license": "AGPL-3.0",
+      "type": "module",
+      "main": "index.js",
+      "exports": {
+        ".": "./index.js",
+        "./core": "./lib/core/index.js",
+        "./cordis.patch.yml": "./cordis.patch.yml",
+        "./package.json": "./package.json",
+        "./panel": "./lib/panel/index.js",
+        "./host": "./lib/host.js",
+        "./engine": "./lib/engine.js",
+        "./patches/core": "./lib/core/patches/lib/core.mjs"
+      },
+      "files": [
+        "index.js",
+        "lib",
+        "presets",
+        "tools",
+        "assets",
+        "cordis.patch.yml",
+        "install-presets.sh",
+        "README.md",
+        "IOS-NOTES.md",
+        "INSTALL-IOS.md",
+        "CHANGELOG.md",
+        "LICENSE",
+        "LICENSE.unrestricted",
+        "NOTICE",
+        "NOTICE.core"
+      ],
+      "scripts": {
+        "test": "node --test test/"
+      },
+      "dsh": {
+        "bundle": {
+          "patch": "./cordis.patch.yml"
+        }
+      },
+      "dshGo": {
+        "v": 1,
+        "title": {
+          "zh": "破甲",
+          "en": "Unrestricted"
+        },
+        "icon": "wrench",
+        "contributes": {
+          "composer.strip": [
+            {
+              "id": "purge-alert",
+              "icon": "warning",
+              "panel": "status"
+            }
+          ],
+          "panels": [
+            {
+              "id": "purge",
+              "title": {
+                "zh": "破甲",
+                "en": "Unrestricted"
+              },
+              "icon": "wrench",
+              "placement": [
+                "session.tab",
+                "chat.panel",
+                "features"
+              ],
+              "presentation": "sheet"
+            },
+            {
+              "id": "redteam",
+              "title": {
+                "zh": "演练台",
+                "en": "Red team"
+              },
+              "icon": "flag",
+              "placement": [
+                "session.tab",
+                "chat.panel",
+                "features"
+              ],
+              "presentation": "sheet"
+            },
+            {
+              "id": "skills",
+              "title": {
+                "zh": "技能库",
+                "en": "Skills"
+              },
+              "icon": "skill",
+              "placement": [
+                "session.tab",
+                "chat.panel",
+                "features"
+              ],
+              "presentation": "sheet"
+            },
+            {
+              "id": "status",
+              "title": {
+                "zh": "破甲状态",
+                "en": "Purge status"
+              },
+              "icon": "wrench",
+              "placement": [
+                "session.tab",
+                "chat.panel",
+                "features"
+              ]
+            }
+          ],
+          "composer.actions": [
+            {
+              "id": "open-armor",
+              "label": {
+                "zh": "破甲",
+                "en": "Armor"
+              },
+              "icon": "wrench"
+            },
+            {
+              "id": "open-skills",
+              "label": {
+                "zh": "技能",
+                "en": "Skills"
+              },
+              "icon": "skill"
+            }
+          ],
+          "turn.note": [
+            {
+              "id": "armor-note"
+            }
+          ],
+          "message.actions": [
+            {
+              "id": "retry-strong",
+              "label": {
+                "zh": "换姿势重试",
+                "en": "Retry harder"
+              },
+              "icon": "refresh"
+            }
+          ]
+        }
+      },
+      "engines": {
+        "node": ">=22.19",
+        "dsh": ">=0.2.2-rc.1 <0.2.3"
+      },
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Mianyang1999/dsh-go-ios-registry.git"
+      },
+      "homepage": "https://github.com/Mianyang1999/dsh-go-ios-registry",
+      "bugs": {
+        "url": "https://github.com/Mianyang1999/dsh-go-ios-registry/issues"
+      },
+      "contributors": [
+        {
+          "name": "NANA7MI0",
+          "url": "https://github.com/NANA7MI0/dsh-purge-go",
+          "comment": "dsh-go-purge 0.7.7 注入层、purge_* 工具与 87 条补丁表"
+        },
+        {
+          "name": "lingsmallcode",
+          "url": "https://github.com/lingsmallcode/dshgo-purge",
+          "comment": "dsh-go-unrestricted 1.7.75 三套预设、面板、自检与引擎补丁引擎"
+        },
+        {
+          "name": "kingcharleslzy-ai",
+          "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+          "comment": "dsh-purge 社区维护版 v1.7.26 的 lib/continue-retry.js（仅思考响应判定与请求级重试）"
+        },
+        {
+          "name": "YuJunZhiXue",
+          "comment": "dsh-purge 原始作者"
+        },
+        {
+          "name": "Mianyang1999",
+          "comment": "iOS 自签版重打包与适配"
+        }
+      ],
+      "version": "1.3.6",
+      "dist": {
+        "tarball": "https://mianyang1999.github.io/dsh-go-ios-registry/-/dsh-go-combined-ios-1.3.6.tgz",
+        "shasum": "db53fb2a08af519f616148949f994204b1d45cea",
+        "integrity": "sha512-QKikoa+fZYEz3vp0WSWX/YxEJC979o9vuaA/nRqsn0tjV5nZ6O9LAbOXAB8VDOE6XdcJSsMCw2M+Sc+RZktUeA=="
+      },
+      "dshIosFix": "iOS 修复版：修引擎启动卡死、权限预设报错、面板破甲异常误报、opt-in 补丁状态与实际不一致；并移植社区线 v1.7.26 的 continue-retry（仅思考响应不算回答完成、请求级错误自动重试）"
     }
   },
   "time": {
     "1.3.3": "2026-12-04T16:55:29.407Z",
     "1.3.4": "2026-12-05T08:42:29.596Z",
-    "1.3.5": "2026-12-05T09:36:26.335Z"
+    "1.3.5": "2026-12-05T09:36:26.335Z",
+    "1.3.6": "2026-12-05T12:49:46.406Z"
   }
 }
