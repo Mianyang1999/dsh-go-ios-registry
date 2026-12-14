@@ -106,7 +106,7 @@
         "proot"
       ],
       "dist": {
-        "tarball": "https://raw.githubusercontent.com/Mianyang1999/dsh-go-ios-registry/main/registry/v/0.8.7/dsh-go-purge-0.8.7.tgz",
+        "tarball": "https://raw.githubusercontent.com/Mianyang1999/dsh-go-ios-registry/reg2/registry/v/0.8.7/dsh-go-purge-0.8.7.tgz",
         "integrity": "sha512-6xJAcyH+vjRDECp94i8RIyF9XUe4VUadXNS6n2V0mtTKUcmTYlObd0dvSJuxIi8MbwIkg/DHZG8P+MsYBi/JvQ==",
         "shasum": "e0c5431ded0a4b38ad07e02be2a6316c34fe9c7f"
       }
