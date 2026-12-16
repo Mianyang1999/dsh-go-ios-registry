@@ -1,0 +1,78 @@
+{
+  "name": "local-attachment-exporter",
+  "dist-tags": {
+    "latest": "0.1.1"
+  },
+  "versions": {
+    "0.1.1": {
+      "name": "local-attachment-exporter",
+      "version": "0.1.1",
+      "description": "把当前对话里的图片/文件附件原样导出到工作区（attachments/ 下的原始字节），便于离线处理。",
+      "type": "module",
+      "main": "lib/index.js",
+      "exports": {
+        ".": "./lib/index.js",
+        "./cordis.patch.yml": "./cordis.patch.yml",
+        "./package.json": "./package.json"
+      },
+      "dsh": {
+        "bundle": {
+          "patch": "./cordis.patch.yml"
+        }
+      },
+      "license": "MIT",
+      "scripts": {},
+      "engines": {
+        "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+      },
+      "author": "Mianyang1999",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Mianyang1999/dsh-go-ios-registry.git"
+      },
+      "files": [
+        "lib",
+        "cordis.patch.yml",
+        "README.md",
+        "LICENSE"
+      ],
+      "keywords": [
+        "dsh",
+        "dsh-go",
+        "attachments",
+        "export"
+      ],
+      "dshGo": {
+        "v": 1,
+        "title": {
+          "zh": "附件导出",
+          "en": "Attachment Export"
+        },
+        "icon": "download",
+        "capabilities": [
+          "files"
+        ],
+        "contributes": {
+          "composer.actions": [
+            {
+              "id": "export-attachment",
+              "label": {
+                "zh": "导出附件",
+                "en": "Export"
+              },
+              "icon": "download",
+              "requires": [
+                "files"
+              ]
+            }
+          ]
+        }
+      },
+      "dist": {
+        "tarball": "https://raw.githubusercontent.com/Mianyang1999/dsh-go-ios-registry/main/registry/v/0.1.1/local-attachment-exporter-0.1.1.tgz",
+        "integrity": "sha512-X93xGHAAxsa47bUfzEac7Ak8zbuJYg/tKpsVkG2QRJNLs+nQt70H1XuZoAofMc+uRogO7OeV8HwzECMBY0WMKg==",
+        "shasum": "58ad215d4012081d717eb588e24c22aaed251578"
+      }
+    }
+  }
+}
