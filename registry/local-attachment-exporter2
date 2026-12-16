@@ -1,0 +1,78 @@
+{
+  "name": "local-attachment-exporter2",
+  "dist-tags": {
+    "latest": "0.1.0"
+  },
+  "versions": {
+    "0.1.0": {
+      "name": "local-attachment-exporter2",
+      "version": "0.1.0",
+      "description": "把当前对话里的图片/文件附件原样导出到工作区（attachments/ 下的原始字节），便于离线处理。",
+      "type": "module",
+      "main": "lib/index.js",
+      "exports": {
+        ".": "./lib/index.js",
+        "./cordis.patch.yml": "./cordis.patch.yml",
+        "./package.json": "./package.json"
+      },
+      "dsh": {
+        "bundle": {
+          "patch": "./cordis.patch.yml"
+        }
+      },
+      "license": "MIT",
+      "scripts": {},
+      "engines": {
+        "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+      },
+      "author": "Mianyang1999",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Mianyang1999/dsh-go-ios-registry.git"
+      },
+      "files": [
+        "lib",
+        "cordis.patch.yml",
+        "README.md",
+        "LICENSE"
+      ],
+      "keywords": [
+        "dsh",
+        "dsh-go",
+        "attachments",
+        "export"
+      ],
+      "dshGo": {
+        "v": 1,
+        "title": {
+          "zh": "附件导出",
+          "en": "Attachment Export"
+        },
+        "icon": "download",
+        "capabilities": [
+          "files"
+        ],
+        "contributes": {
+          "composer.actions": [
+            {
+              "id": "export-attachment",
+              "label": {
+                "zh": "导出附件",
+                "en": "Export"
+              },
+              "icon": "download",
+              "requires": [
+                "files"
+              ]
+            }
+          ]
+        }
+      },
+      "dist": {
+        "tarball": "https://raw.githubusercontent.com/Mianyang1999/dsh-go-ios-registry/main/registry/v/0.1.0/local-attachment-exporter2-0.1.0.tgz",
+        "integrity": "sha512-24emM0lgDheDknI1CtnNywinYybQv3yhMY50/EflX7DvDX6L2dk4Zu278V5I1c72XDS8eHd/g81jUEEqg4tafw==",
+        "shasum": "70b94498c5ad26419bc426a780d5318c62278572"
+      }
+    }
+  }
+}
