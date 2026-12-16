@@ -1,12 +1,12 @@
 {
   "name": "local-attachment-export",
   "dist-tags": {
-    "latest": "0.1.0"
+    "latest": "0.1.1"
   },
   "versions": {
-    "0.1.0": {
+    "0.1.1": {
       "name": "local-attachment-export",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "把当前对话里的图片/文件附件原样导出到工作区（attachments/ 下的原始字节），便于离线处理。",
       "type": "module",
       "main": "lib/index.js",
@@ -69,9 +69,9 @@
         }
       },
       "dist": {
-        "tarball": "https://raw.githubusercontent.com/Mianyang1999/dsh-go-ios-registry/main/registry/v/0.1.0/local-attachment-export-0.1.0.tgz",
-        "integrity": "sha512-odFSwpNV2A62e1wjyppoAJkC3UdmoAZqL8cE2lQR7poIlDMDPUKrvoG+UObTMz00l/ZMp9VJQt3um1aeWWlLTg==",
-        "shasum": "b923dd488bea59f30691ef31c02305a71216c885"
+        "tarball": "https://raw.githubusercontent.com/Mianyang1999/dsh-go-ios-registry/main/registry/v/0.1.1/local-attachment-export-0.1.1.tgz",
+        "integrity": "sha512-tQep5YMlWYSzMHhLHif/Ore6oKPhVdFw6XRBYmvP1+Ysu5o0toz03B4wJxFWpqCknUiEoBSNCJ+rjMLvoxJubw==",
+        "shasum": "9ebc13a5dfe262d92e39825b414e2fa4719d9e38"
       }
     }
   }
