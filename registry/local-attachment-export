@@ -21,6 +21,7 @@
         }
       },
       "license": "MIT",
+      "scripts": {},
       "engines": {
         "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
       },
@@ -67,11 +68,10 @@
           ]
         }
       },
-      "scripts": {},
       "dist": {
         "tarball": "https://raw.githubusercontent.com/Mianyang1999/dsh-go-ios-registry/main/registry/v/0.1.0/local-attachment-export-0.1.0.tgz",
-        "integrity": "sha512-Lu0ZwJLAt0R53xDU7+JH5SCiFMYRK//8KJX0oAgjQqlr/AQ50jgP16HQ0m6uLTL2Kg7xBZ85q9jHEoZue6tNOg==",
-        "shasum": "97fed2cd51f0af775cddbace8e7eda28e6c2a62b"
+        "integrity": "sha512-odFSwpNV2A62e1wjyppoAJkC3UdmoAZqL8cE2lQR7poIlDMDPUKrvoG+UObTMz00l/ZMp9VJQt3um1aeWWlLTg==",
+        "shasum": "b923dd488bea59f30691ef31c02305a71216c885"
       }
     }
   }
