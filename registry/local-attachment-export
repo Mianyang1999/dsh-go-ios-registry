@@ -1,0 +1,78 @@
+{
+  "name": "local-attachment-export",
+  "dist-tags": {
+    "latest": "0.1.0"
+  },
+  "versions": {
+    "0.1.0": {
+      "name": "local-attachment-export",
+      "version": "0.1.0",
+      "description": "把当前对话里的图片/文件附件原样导出到工作区（attachments/ 下的原始字节），便于离线处理。",
+      "type": "module",
+      "main": "lib/index.js",
+      "exports": {
+        ".": "./lib/index.js",
+        "./cordis.patch.yml": "./cordis.patch.yml",
+        "./package.json": "./package.json"
+      },
+      "dsh": {
+        "bundle": {
+          "patch": "./cordis.patch.yml"
+        }
+      },
+      "license": "MIT",
+      "engines": {
+        "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+      },
+      "author": "Mianyang1999",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Mianyang1999/dsh-go-ios-registry.git"
+      },
+      "files": [
+        "lib",
+        "cordis.patch.yml",
+        "README.md",
+        "LICENSE"
+      ],
+      "keywords": [
+        "dsh",
+        "dsh-go",
+        "attachments",
+        "export"
+      ],
+      "dshGo": {
+        "v": 1,
+        "title": {
+          "zh": "附件导出",
+          "en": "Attachment Export"
+        },
+        "icon": "download",
+        "capabilities": [
+          "files"
+        ],
+        "contributes": {
+          "composer.actions": [
+            {
+              "id": "export-attachment",
+              "label": {
+                "zh": "导出附件",
+                "en": "Export"
+              },
+              "icon": "download",
+              "requires": [
+                "files"
+              ]
+            }
+          ]
+        }
+      },
+      "scripts": {},
+      "dist": {
+        "tarball": "https://raw.githubusercontent.com/Mianyang1999/dsh-go-ios-registry/main/registry/v/0.1.0/local-attachment-export-0.1.0.tgz",
+        "integrity": "sha512-Lu0ZwJLAt0R53xDU7+JH5SCiFMYRK//8KJX0oAgjQqlr/AQ50jgP16HQ0m6uLTL2Kg7xBZ85q9jHEoZue6tNOg==",
+        "shasum": "97fed2cd51f0af775cddbace8e7eda28e6c2a62b"
+      }
+    }
+  }
+}
